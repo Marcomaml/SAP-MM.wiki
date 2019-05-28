@@ -14,5 +14,5 @@ WM things
 
 5. Confirm Transfer Order
    LT 12
-   Display Transfer ORDER
+   Display Transfer ORDER 查看转出单是否被确认
    lt21
